@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# uploaded files (photos & videos)
+uploads/
+
+# build
+dist/
+
+# env files
+.env
