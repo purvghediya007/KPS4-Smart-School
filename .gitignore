@@ -1,11 +1,5 @@
-# dependencies
 node_modules/
-
-# uploaded files (photos & videos)
 uploads/
-
-# build
+src/uploads/
 dist/
-
-# env files
 .env
